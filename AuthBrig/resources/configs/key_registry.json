@@ -1,0 +1,14 @@
+{
+  "Br13": {
+    "unit_id": "BRIG-21bda9",
+    "config_file": "C:/Users/kaktu/Desktop/Сonfigs/Br13.bin",
+    "aes_key_base64": "gKMzwC4+NpVjgVool162H5/VmHFm8lam3XDj7FybUG4=",
+    "valid_until": "2025-12-07T13:40:09Z",
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr7GUNBu2ESJ27V0WUXuL\nkSApI/AQEGzXEsS6RZINdez7q77Wq4yCO+xeSwipWQFL4vlcUljzGw3U1qu4Sbit\nMXGue0bI9/zDd8bCTp3m7+w7AKjt726Ml0dnptXINSOCWCpRj9U7QKdLVXWA1p60\nAjyZNxxNLpq/zfXJPDKMkIsnGhRqO0GTLc8al4E0CwDOOZFWtTbgkwlB/yafuj/x\nlz4hLTVoyn1dwQL3x2nKHEIlmBPKC567hGyjSSCTagOxBVejxXFiMBcNcNcHw7kv\nmXsyryqEIiHNfVcgBwAOCfPPFbHLjbtlHNlbeLMkpSB3WrwbR3PX8FqprB33hYB1\nkwIDAQAB\n-----END PUBLIC KEY-----",
+    "parent_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvwrUKtUnbBl6IJ34lo2h\nNiGF11Rxxm+mTY7XqH9EzAu1zdz1P8rVjXEteFDvB8Ke+WlZKvUx6Dt4hgMDswcz\nZv5k4rGeRJM7MqrsjVw9KQHIHGsuBhaMIwDaZQ045GTMd9V0TgOSyuSPTOQd4J3v\nmOWZduJfk2copptuJHNrMAw3AeL1eXtsc1BL5YrTH6jga0OVia02kVbiK1reXzaf\n/1mOQrSbXpDsapJ4P2WCy1VFt0E4rZIotIxWeu5Whth24MpMmTOkgYJTgIjTHZqO\n88X/PpEWRrAerE7n5ajr/avsKMGML/62ABOEH3wc6RjuUjlW97RUPCZa2k7uPREe\nXQIDAQAB\n-----END PUBLIC KEY-----",
+    "signature": "tZJfAAag3i8DAIIn4ZeNj2Xz2JwBtWBckGPV/FfnC5PUvKheKyyXOduoHkUzMrz/kHFSzlPoiIxe6OFtbZ72Ktt/WU4+szF3gtptRy7gU2V6oxrnqdh+Uxu9GN/zQXpkslLig1VC5WQ/50o1VfuPaLWiALozqgys5jT8dofnBpwElBuzMAUU8nYOiRm99KpnYIp6+PDWMPlf/8grEp/72NpbZbMwIb4ngC8m6AQ2VRQMt0nJyx/prAig9oHQtq6NjPnRtjTWHNmdnBl+q1FvSADY83d1KJa4/EoThvTulaemQ4ClFwYg2wI5FBgKs8vGc1cjd8/IKgrz2TMTGDl9Ng==",
+    "issued_by_unit_id": "CORPS-001",
+    "issued_at": "2025-11-07T13:40:09Z",
+    "gpu_guid": "PCI\\VEN_1002&DEV_1636&SUBSYS_1FDF1043&REV_C6\\4&12C9051D&0&0041"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Корпус",
+  "unit_id": "CORPS-001",
+  "gpu_guid": null,
+  "children": [
+    {
+      "name": "Br13",
+      "unit_id": "BRIG-21bda9",
+      "gpu_guid": "PCI\\VEN_1002&DEV_1636&SUBSYS_1FDF1043&REV_C6\\4&12C9051D&0&0041",
+      "children": []
+    },
+    {
+      "name": "Bat113",
+      "unit_id": "UNIT-851485",
+      "gpu_guid": "PCI\\VEN_10DE&DEV_2520&SUBSYS_1FDF1043&REV_A1\\4&5176E4&0&0009",
+      "children": []
+    },
+    {
+      "name": "BR63",
+      "unit_id": "BRIG-078b3d",
+      "gpu_guid": "PCI\\VEN_10DE&DEV_2520&SUBSYS_1FDF1043&REV_A1\\4&5176E4&0&0009",
+      "children": []
+    },
+    {
+      "name": "Bat385",
+      "unit_id": "UNIT-6956e2",
+      "gpu_guid": "PCI\\VEN_10DE&DEV_2520&SUBSYS_1FDF1043&REV_A1\\4&5176E4&0&0009",
+      "children": []
+    },
+    {
+      "name": "BR2",
+      "unit_id": "BRIG-48a3c9",
+      "gpu_guid": null,
+      "children": []
+    }
+  ]
+}
